@@ -1,4 +1,7 @@
-# Policy config file format
+- [File format](#file-format)
+- [Example config files](#example-config-files)
+
+# File format
 Currently the policy has the following options. Note that JSON policy files do not allow comments, remove any # lines in the file before setting the policy. You may also want to use an online JSON format validator like https://jsonlint.com/ to make sure you didn't mess up the syntax.
 
 ```
